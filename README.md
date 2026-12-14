@@ -11,7 +11,7 @@ measure whether it can be trusted.
 
 ## Corpus
 15–20 publicly available PDFs: OSHA machine-safety guides and NIST Advanced Manufacturing Series
-reports. Full list with links in [corpus/SOURCES.md](corpus/SOURCES.md).
+reports. Full list with links in [docs/SOURCES.md](docs/SOURCES.md).
 PDFs are downloaded by a script, not committed.
 
 ## Architecture (planned)

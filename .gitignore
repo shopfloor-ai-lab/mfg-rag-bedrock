@@ -34,3 +34,6 @@ bin/
 
 ### IntelliJ module files ###
 *.iml
+
+### IntelliJ project settings ###
+.idea/

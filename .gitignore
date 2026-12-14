@@ -37,3 +37,9 @@ bin/
 
 ### IntelliJ project settings ###
 .idea/
+
+.env
+corpus/*.pdf
+data/
+.venv/
+__pycache__/

@@ -31,3 +31,6 @@ bin/
 ### Local tool state (never commit) ###
 /~/
 .claude-personal/
+
+### IntelliJ module files ###
+*.iml

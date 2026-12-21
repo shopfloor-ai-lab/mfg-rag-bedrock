@@ -32,7 +32,9 @@ PDFs are downloaded by a script, not committed.
 | — | baseline | — | — | not run yet |
 
 ## Cost
-Cost per question and per full eval run will be recorded here.
+- 22 Dec 2026, `src/hello_bedrock.py` (eu-central-1): embedding 10 tokens (Titan Text Embeddings V2);
+  chat 13 in / 34 out (Nova Lite, EU inference profile) ≈ $0.0000118 per run.
+  Prices: list prices as of Dec 2026; confirm on the AWS Bedrock pricing page.
 
 ## Decisions
 Key choices and why (chunk size, embedding model, region, index) are recorded in `docs/adr/`.

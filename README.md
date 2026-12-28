@@ -10,9 +10,11 @@ a cited question-answering system over manufacturing documents, and, more import
 measure whether it can be trusted.
 
 ## Corpus
-15–20 publicly available PDFs: OSHA machine-safety guides and NIST Advanced Manufacturing Series
+13 publicly available PDFs: OSHA machine-safety guides and NIST Advanced Manufacturing Series
 reports. Full list with links in [docs/SOURCES.md](docs/SOURCES.md).
 PDFs are downloaded by a script, not committed.
+Ingested: 13 documents, 574 pages (38 near-empty pages skipped) → 
+785 chunks of ~600 tokens with 100-token overlap, never crossing a page. See [ADR 0001](docs/adr/0001-chunking.md).
 
 ## Architecture (planned)
 1. **Ingest**: PDF → text per page → chunks of ~600 tokens with ~100 overlap, keeping document and page.
